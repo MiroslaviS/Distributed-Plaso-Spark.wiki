@@ -21,16 +21,18 @@ Only the first two images needs to be build. The HDFS image is downloaded from i
 ## Building Spark image
 Dockerfile for Spark image is located in project structure `/spark/Dockerfile`. The build needs to be initiated from root directory of project because of `COPY` command used for Plasospark components: **spark**, **dfvfshadoop** and **Plaso project**. 
 
-`cd Distributed-Plaso-Spark
- docker build -f spark/Dockerfile .
-`
+```
+cd Distributed-Plaso-Spark
+docker build -f spark/Dockerfile .
+```
 
 ## Building Webservice image
 Dockerfile for Webservice image is located in project structure `Distributed-Plaso-Spark/docker-app/Dockerfile`. The build needs to be initiated from root directory of project because of `COPY` command used for Plasospark components: **Plaso project**
 
-`cd Distributed-Plaso-Spark
- docker build -f docker-app/Dockerfile .
-`
+```
+cd Distributed-Plaso-Spark
+docker build -f docker-app/Dockerfile .
+```
 
 
 ## Deployment

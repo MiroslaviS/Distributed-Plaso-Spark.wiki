@@ -36,6 +36,11 @@ docker build -f docker-app/Dockerfile .
 
 
 ## Deployment
+```
+cd Distributed-Plaso-Spark/services
+docker-compose up
+```
+
 The default infrastructure is defined in Docker compose file located in `Distributed-Plaso-Spark/services/docker-compose`. The compose file will download a pre-built images from Plasospark repository and HDFS image will be download from Tarzan repository. 
 
 Plasospark source codes are mounted as volume into Plasospark running container in `/app`. In case of modification of the Plasospark source code the webservice is restarted and the modifications are load (The Flask framework is run in debug version as default).

@@ -18,7 +18,7 @@ Following graph shows how the Plasospark scales with available resource in the S
 
 
 # Data-skew optimization
-Results of optimalization for implemented data-skew optimalization. Test data were causing unbalanced data distribution across Spark partitions. This unbalanced distribution were causing even longer extraction times.
+Results of optimalization for data-skew problem. Test data were causing unbalanced data distribution across Spark partitions. This unbalanced distribution were causing even longer extraction times.
 ![data_skew_optimization (4)](https://github.com/MiroslaviS/Distributed-Plaso-Spark/assets/22943614/57ac6f2c-b246-4060-aca9-66d4b7c7512a)
 ![100part_extr_time (3)](https://github.com/MiroslaviS/Distributed-Plaso-Spark/assets/22943614/2a008f23-130e-4e7c-b493-e0696406fc0e)
 
